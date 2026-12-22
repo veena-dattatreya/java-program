@@ -1,38 +1,18 @@
-package exception;
+package interface_1;
 
-import java.util.Scanner;
+import abstract_class.override;
 
-public class Exam2 {
+public class Exam2 implements Exam1{
+	@override 
+	 public int add(int a,int b)
+	{
+		return (a+b);
+	}
 
 	public static void main(String[] args) {
-		Scanner sc=new Scanner(System.in);
-		System.out.println("welcome");
-		System.out.println("enter 1st number");
-		int a=sc.nextInt();
-		System.out.println("enter 2nd number");
-		int b=sc.nextInt();
-		
-        try 
-		{
-		System.out.println("res:"+a/b);
-		
-		}
-		
-		
-		catch(ArithmeticException i)
-		{
-			System.out.println("please enter valid  input");
-	   }
-
-		
-		
-		finally
-		{
-			System.out.println("please visit again");
-		}
-		
-		System.out.println("Thank you for visiting");//not execute after finally block
-
+		 Exam2 e=new Exam2();
+		int res= e.add(20,30);
+System.out.println(res);
 	}
 
 }

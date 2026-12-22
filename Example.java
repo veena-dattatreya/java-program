@@ -1,13 +1,18 @@
-package abstract_class;
-//abstract class
+package file_handling_IOException;
+import java.io.File;
+import java.io.IOException;
 
-public abstract class Example {
-	//abstract method
-	
-	public abstract void data();
+public class Example {
 
 	public static void main(String[] args) {
-		System.out.println("abstract class created");
+		File f=new File("E:\\core_java\\file1.txt");
+		try {
+		f.createNewFile();
+		}
+		catch(IOException e)
+		{
+			System.out.println("please provide correct path");
+		}
 
 	}
 
