@@ -1,21 +1,11 @@
-package decision_statement;
+package conditionaloperators;
 
-public class example2 {
+public class example2{
 
 	public static void main(String[] args) {
-		 int a=15;
-			if (a>0)
-			{
-				System.out.println("a is positive number");
-			}
-			else if(a==0)
-		    {
-		    	System.out.println("a is zero");
-			}
-			else
-			{
-				System.out.println("a is negative number");
-			}
-	}
+		int num=-2;
+	String res=	num>0 ?"positive":"negetive";
+		System.out.println(res);
 
+	}
 }

@@ -1,25 +1,14 @@
-package decision_statement;
+package conditionaloperators;
 
 public class exam3 {
 
 	public static void main(String[] args) {
-		int month=5;
-		switch(month)
-		{
-		case 1:System.out.println("this is month of jan and has 31 days");
-		break;
-		case 2:System.out.println("this is month of feb and has 28 days");
-		break;
-		case 3:
-		System.out.println("this is month of mar and has 31 days");
-	    break;
-		case 4:System.out.println("this is month of apr and has 30 days");
-		break;
-		case 5:System.out.println("this is month of may and has 31 days");
-		break;
-		case 6:	System.out.println("this is month of jun and has 30 days");
-		break;
-		}
+		int a=35, b=45;
+		String res=	a>b?"a is greater":"b is greater";
+		System.out.println(res);
+
 	}
 
-}
+	}
+
+
